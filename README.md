@@ -1,19 +1,16 @@
 # Todo
 
-A to-do application repository. This README is a starter guide; confirm the framework, features, and run commands against the current source before adding project-specific claims.
+A repository for a to-do application.
+
+## Product purpose
+A task-management interface typically helps users capture tasks, review outstanding work and track completion. The exact supported functionality and technology stack should be confirmed from the current source code.
 
 ## Getting started
+1. Inspect the project files and identify the framework and runtime.
+2. Install dependencies using the repository's package manifest and lockfile.
+3. Configure any required environment variables locally.
+4. Start the application using the script defined by the project.
+5. Run available tests and verify the implemented task workflows.
 
-1. Review the source files and identify the app entry point and required runtime.
-2. Install dependencies using the repository's package/dependency manifest.
-3. Configure any required environment variables in a local file that is excluded from Git.
-4. Start the application using the command appropriate for the detected framework.
-5. Run available tests and verify create, read, update, and delete flows if supported.
-
-## Recommended improvements
-
-- Document the stack, screenshots, and exact local setup.
-- Validate user input and handle empty/error states.
-- Add tests for task creation, completion, editing, and deletion.
-- Keep secrets and personal data out of commits.
-- Include accessibility and responsive-layout checks if this is a web UI.
+## Development considerations
+Input validation, clear empty/error states, accessible controls, responsive layouts and tests for task lifecycle operations are useful quality checks. Do not commit secrets or personal task data.
